@@ -1,33 +1,60 @@
 ---
 layout: archive
-title: "Publications & Patent"
+title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
 
-<div style="margin-bottom: 1.2em; padding: 0.5em 0.9em; background: #f4f7fb; border-left: 4px solid #183a66; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5em;">
-  <span>You can also view my citation metrics on <a href="{{site.author.googlescholar}}">Google Scholar</a> and <a href="https://www.webofscience.com/wos/author/record/HHS-6683-2022">Web of Science</a>.</span>
-  <a href="/zh/publications/" style="display: inline-block; padding: 0.25em 0.75em; background: #183a66; color: #ffffff; border-radius: 4px; text-decoration: none; font-weight: 600; font-size: 0.9em;">中文版</a>
+<div style="display:flex;align-items:center;justify-content:space-between;background:#f4f6f9;border-left:4px solid #183a66;padding:10px 14px;border-radius:4px;margin-bottom:1.4em;">
+  <span style="font-size:0.92em;color:#333;"><strong>Language:</strong> English (Default)</span>
+  <a href="/zh/publications/" style="background:#183a66;color:#ffffff;padding:6px 14px;border-radius:4px;text-decoration:none;font-size:0.9em;font-weight:600;">切换到中文版 (中文)</a>
 </div>
 
-{% include base_path %}
+<p style="margin-bottom:1.2em;">
+  You can also find my complete publication record on
+  <a href="https://scholar.google.com/citations?user=FhDk670AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+  and
+  <a href="https://orcid.org/0009-0008-2018-2215" target="_blank" rel="noopener">ORCID</a>.
+</p>
 
-{% if site.publication_category %}
-  {% for category in site.publication_category %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<h2>Peer-Reviewed Journal Articles</h2>
+<ol style="line-height:1.65;padding-left:1.3em;">
+  <li style="margin-bottom:1.1em;">
+    <strong><a href="https://doi.org/10.3390/fi18100518" target="_blank" rel="noopener">Secure Resource Allocation Against Honest-but-Curious Relays in Underlay CR-NOMA Networks: A Constraint-Aware Hybrid D3QN-TD3 Approach</a></strong><br>
+    <strong>J. Xiao</strong> <em>(First &amp; Corresponding Author)</em>, C. Guo, and P. Zhang<br>
+    <em>Future Internet</em>, vol. 18, no. 10, p. 518, Sep. 2026. &nbsp;[<a href="https://doi.org/10.3390/fi18100518" target="_blank" rel="noopener">DOI: 10.3390/fi18100518</a>]
+  </li>
+  <li style="margin-bottom:1.1em;">
+    <strong><a href="https://doi.org/10.1109/TWC.2026.3715363" target="_blank" rel="noopener">Aerial IRS Deployment-Aided Secure Computation Offloading Against DISCO Jamming Attacks</a></strong><br>
+    M. Min, P. Zhang, <strong>J. Xiao</strong>, R. Yang, S. Li, H. Huang, H. Zhang, and Z. Han<br>
+    <em>IEEE Transactions on Wireless Communications</em>, vol. 25, pp. 21497–21512, 2026. &nbsp;[<a href="https://doi.org/10.1109/TWC.2026.3715363" target="_blank" rel="noopener">DOI: 10.1109/TWC.2026.3715363</a>]
+  </li>
+  <li style="margin-bottom:1.1em;">
+    <strong><a href="https://doi.org/10.3390/s23146321" target="_blank" rel="noopener">Learning-Based IRS-Assisted Secure Transmission for Mine IoTs</a></strong><br>
+    M. Min, <strong>J. Xiao</strong>, P. Zhang, J. Song, and S. Li<br>
+    <em>Sensors</em>, vol. 23, no. 14, p. 6321, Jul. 2023. &nbsp;[<a href="https://doi.org/10.3390/s23146321" target="_blank" rel="noopener">DOI: 10.3390/s23146321</a>]
+  </li>
+  <li style="margin-bottom:1.1em;">
+    <strong><a href="https://doi.org/10.13272/j.issn.1671-251x.18137" target="_blank" rel="noopener">Discussion on Intelligent Reflecting Surface Technology and Its Application in Wireless Blind Spot Coverage in Coal Mines</a></strong> <em>(in Chinese)</em><br>
+    S. Li, P. Zhang, M. Min, Z. Li, M. Zhang, and <strong>J. Xiao</strong><br>
+    <em>Journal of Mine Automation</em>, vol. 49, no. 6, pp. 112–119, Jun. 2023. &nbsp;[<a href="https://doi.org/10.13272/j.issn.1671-251x.18137" target="_blank" rel="noopener">DOI: 10.13272/j.issn.1671-251x.18137</a>]
+  </li>
+</ol>
+
+<h2>Conference Proceedings</h2>
+<ol style="line-height:1.65;padding-left:1.3em;">
+  <li style="margin-bottom:1.1em;">
+    <strong><a href="https://doi.org/10.1109/ICCC57788.2023.10233405" target="_blank" rel="noopener">IRS-Aided Mobile Edge Computing for Mine IoT Networks using Deep Reinforcement Learning</a></strong><br>
+    P. Zhang, M. Min, <strong>J. Xiao</strong>, S. Li, and H. Zhang<br>
+    In <em>Proc. IEEE/CIC International Conference on Communications in China (ICCC)</em>, Dalian, China, Aug. 2023, pp. 1–6. &nbsp;[<a href="https://doi.org/10.1109/ICCC57788.2023.10233405" target="_blank" rel="noopener">DOI: 10.1109/ICCC57788.2023.10233405</a>]
+  </li>
+</ol>
+
+<h2>Granted Patent</h2>
+<ol style="line-height:1.65;padding-left:1.3em;">
+  <li style="margin-bottom:1.1em;">
+    <strong>An Intelligent Reflecting Surface-Assisted Secure Offloading Method for Mine IoT</strong><br>
+    M. Min, P. Zhang, <strong>J. Xiao</strong>, S. Li, and S. Yang<br>
+    China Invention Patent <code>ZL202310949703.8</code> (Pub. No. <code>CN116963183A</code>), Granted Mar. 8, 2024.
+  </li>
+</ol>
