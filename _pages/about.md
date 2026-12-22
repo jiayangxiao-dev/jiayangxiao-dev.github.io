@@ -30,3 +30,6 @@ I am an M.S. student in **Computer Engineering** at **Arizona State University (
 - **Publications & Patent**: 5 peer-reviewed papers (*IEEE TWC*, *Future Internet*, *Sensors*, *IEEE/CIC ICCC*, *Journal of Mine Automation*) and 1 granted China invention patent (`ZL202310949703.8`).
 - **Academic Service**: Peer Reviewer for *IEEE Access* (16 completed review rounds in 2026) and Conference Reviewer for *ACDSA* (2026).
 - **Industry Experience**: Software & Embedded Systems Intern at **Voltgo Power Inc.** (Los Angeles, CA; LiFePO₄ BMS communication module & field deployment) and Network Engineering Intern at **Jiangsu Future Networks Innovation Institute** (SDN/OpenDaylight & Spring Boot APIs).
+
+## Beyond Research
+Outside of research and coursework, I am a hands-on PC hardware enthusiast who enjoys building desktop PCs across different platforms, reading world history and philosophy, and practicing long-term value investing across equities, funds, and fixed-income markets (6+ years). I also love independent solo travel—having explored the U.S., U.K., New Zealand, UAE, Japan, Singapore, and Malaysia on my own—and unwinding with specialty coffee brewing and pop music.

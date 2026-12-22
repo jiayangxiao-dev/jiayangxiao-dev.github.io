@@ -24,10 +24,11 @@ author_profile: true
   - *FSE 598: Programming Languages and Paradigms*（Session A）
   - *CSE 565: Software Verification, Validation and Testing*（Session B）
   - *FSE 598: Emerging Computing Technologies*（Session B）
-- **主要职责**：协助开展实验课、习题课辅导、作业评分与考场监考。
+- **主要职责**：负责校对课程材料、在 Canvas 平台回复学生提问，以及协助作业评分与考场监考。
 
 ## 中国矿业大学（研究生院）
 
-### 助教（Teaching Assistant）— 2024 春季学期（2024 年 3 月 – 2024 年 5 月）
+### 助教（Teaching Assistant）— 2024 春季学期（2024 年 2 月 – 2024 年 6 月）
+- **授课教师**：闵明慧教授（Prof. Minghui Min）
 - **负责课程**：《电工电子技术基础》（*Electrical Engineering Fundamentals*）
 - **主要职责**：主讲考前复习串讲、批改课程作业并提供详细书面反馈、指导本科生线下实验课。
