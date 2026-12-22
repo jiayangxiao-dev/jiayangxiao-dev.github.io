@@ -1,19 +1,19 @@
 ---
 layout: archive
-title: "Publications"
+title: "Publications & Patent"
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<div style="margin-bottom: 1.2em; padding: 0.5em 0.9em; background: #f4f7fb; border-left: 4px solid #183a66; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5em;">
+  <span>You can also view my citation metrics on <a href="{{site.author.googlescholar}}">Google Scholar</a> and <a href="https://www.webofscience.com/wos/author/record/HHS-6683-2022">Web of Science</a>.</span>
+  <a href="/zh/publications/" style="display: inline-block; padding: 0.25em 0.75em; background: #183a66; color: #ffffff; border-radius: 4px; text-decoration: none; font-weight: 600; font-size: 0.9em;">中文版</a>
+</div>
 
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
 {% if site.publication_category %}
-  {% for category in site.publication_category  %}
+  {% for category in site.publication_category %}
     {% assign title_shown = false %}
     {% for post in site.publications reversed %}
       {% if post.category != category[0] %}
@@ -31,6 +31,3 @@ author_profile: true
     {% include archive-single.html %}
   {% endfor %}
 {% endif %}
-
-
-
