@@ -24,7 +24,7 @@ redirect_from:
   - **Weighted Average**: 81.1 / 100 (Major GPA: 3.23 / 4.00) · **Advisor**: Prof. Minghui Min
   - **Graduate Coursework**: Machine Learning and Applications, Modern Signal Processing, Modern Network Technologies and Applications, Image Analysis and Recognition, Mining IoT Technology, Lectures on the Frontier of Information and Communication Engineering, Academic Paper Writing Guidance.
 - **B.Eng. in Electronic and Information Engineering**, China University of Mining and Technology (CUMT), *Aug 2019 – Jun 2023*
-  - **Weighted Average**: 86.31 / 100 (**GPA: 3.58 / 4.00**; 3.78 / 5.00, Top 25%) · **Undergraduate Thesis**: *Research on IRS-Assisted Secure Communication Technology of the Internet of Things in Mine* (Grade: A / Excellent)
+  - **Weighted Average**: 86.31 / 100 (**GPA: 3.58 / 4.00**; 3.78 / 5.00, Top 15%) · **Undergraduate Thesis**: *Research on IRS-Assisted Secure Communication Technology of the Internet of Things in Mine* (Grade: A / Excellent)
   - **Core Coursework**:
     - *Computing & Networks*: C++ Program Design, Data Structures & Analysis of Algorithms, Fundamentals of Network Programming, Analysis and Design of Network, Foundations of Information and Communication Networks, Protocol Engineering, Wireless Sensor Networks, Embedded Systems, Digital Logic & Digital System Design, Introduction to Intelligent Robotics, MATLAB System Simulation.
     - *Communications, Signal Processing & Electronics*: Circuit Analysis, Analog Electronic Technology, Sensing Technology, Electromagnetic Fields & Waves, Signals & Linear Systems, Digital Signal Processing, Communication Principles, Communication Electronic Circuits, Foundation of RF Circuits, Principle of Antenna.
